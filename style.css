@@ -1,0 +1,227 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background: #f3f1ea;
+    color: #333;
+    transition: background 0.3s, color 0.3s;
+    overflow-x: hidden;
+    background-color: #a1edc2
+}
+
+.banner {
+    position: relative;
+    width: 100%;
+    height: 400px;
+    background-image: url("shutterstock-425106391-750x410.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+     display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.image-text {
+    font-size: 60px;
+    font-weight: 900;
+    text-transform: uppercase;
+    background-image: url("shutterstock-425106391-750x410.png");
+    background-size: cover;
+    background-position: center;
+    color: transparent;
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-stroke: 2px rgb(192, 236, 244);
+    text-shadow: 2px 2px 4px rgba(49,46,46,0.4);
+}
+
+#darkModeBtn {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    font-size: 22px;
+    background: transparent;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+
+body.dark {
+    background: #1a1a1a;
+    color: #e6e6e6;
+}
+
+.dark .image-text {
+    background-image: url("shutterstock-425106391-750x410.png") !important;
+}
+body.dark .image-text {
+    background-image: url("shutterstock-425106391-750x450.jpg") !important;
+    -webkit-text-stroke: 2px rgb(147, 212, 226);
+
+}
+
+body.dark footer {
+    background: #0e261b;
+}
+
+body.dark .card {
+    background: #2b2b2b;
+}
+
+.banner *:not(.image-text) {
+    color: rgba(255, 255, 255, 0.929) !important;
+}
+
+.intro {
+    display: flex;
+    flex-wrap: wrap;
+    padding: 40px 10%;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    width: 100%
+}
+
+.intro img {
+    width: 450px;
+    border-radius: 10px;
+}
+
+.intro div {
+    max-width: 500px;
+}
+
+.intro h2 {
+    color: #2e8b57;
+    margin-bottom: 10px;
+}
+
+.alt-section {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    padding: 60px 5%;
+    width: 100%;
+}
+
+.alt-section img.alt-img {
+    width: 450px;     
+    height: 300px;     
+    border-radius: 20px;
+    object-fit: cover;
+    box-shadow: 0 4px 12px rgb(4, 251, 45);
+    transition: transform 0.4s ease;
+}
+
+.alt-section img.alt-img:hover {
+    transform: scale(1.05);
+}
+
+.alt-text h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+    color: white;
+    position: relative;
+    display: inline-block;
+}
+
+.alt-text h2::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+    width: 0%;
+    height: 4px;
+    background-color: #2e8b57;
+    transition: width 0.4s ease;
+}
+
+.alt-text h2:hover::after {
+    width: 100%;
+}
+
+.text-banner {
+    background-color: #2e8b57;
+    color: white;
+    padding: 10px 15px;
+    display: block;
+    border-radius: 6px;
+    width: fit-content;
+}
+
+.left-image {
+    flex-direction: row;  
+}  
+
+.right-image {
+    flex-direction: row-reverse; 
+}
+
+@media (max-width: 800px) {
+    .alt-section {
+        flex-direction: column;
+        text-align: center;
+    }
+    .alt-text, .alt-section img {
+        width: 100%;
+    }
+}
+
+.alt-section img.alt-img {
+    width: 40%;
+    border-radius: 20px;
+    object-fit: cover;
+    box-shadow: 0 4px 12px rgb(3, 255, 66);
+    transition: transform 0.4s ease;
+}
+
+.alt-section img.alt-img:hover {
+    transform: scale(1.05);
+}
+
+.alt-text h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+    color: #ffffff;
+    position: relative;
+    display: inline-block;
+}
+
+.alt-text h2::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+    width: 0%;
+    height: 4px;
+    background-color: #2e8b57;
+    transition: width 0.4s ease;
+}
+
+.alt-text h2:hover::after {
+    width: 100%;
+}
+
+.text-banner {
+    background-color: #2e8b57;
+    color: white;
+    padding: 10px 15px;
+    display: block;
+    border-radius: 6px;
+    width: fit-content;
+}
+
+footer {
+    background: #1f5f3b;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
